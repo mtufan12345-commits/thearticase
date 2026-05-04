@@ -1,0 +1,10 @@
+import createMiddleware from 'next-intl/middleware';
+import { routing } from '../i18n/routing';
+
+export default createMiddleware(routing);
+
+export const config = {
+  matcher: [
+    '/((?!api|_next|images|favicon\\.ico|robots\\.txt|sitemap\\.xml|llms\\.txt|TheArtiCase_Brochure_NL\\.pdf|TheArtiCase_Brochure_EN\\.pdf|.*\\..*).*)',
+  ],
+};

@@ -1,0 +1,415 @@
+{
+  "metadata": {
+    "home": {
+      "title": "TheArtiCase | Custom Telefoonhoesjes Bedrukt op Locatie",
+      "description": "Huur de ArtiCase machine voor jouw evenement en bedruk custom telefoonhoesjes op locatie. Uniek, memorabel en perfect als event giveaway."
+    },
+    "verhuur": {
+      "title": "Telefoonhoesje Printer Huren voor Evenementen",
+      "description": "Huur een telefoonhoesje printer voor jouw evenement. Vanaf €395 per dagdeel, inclusief operator en materialen."
+    },
+    "contact": {
+      "title": "Contact & Offerte Aanvragen",
+      "description": "Neem contact op met TheArtiCase voor een offerte op maat. Bel, mail of WhatsApp direct."
+    },
+    "faq": {
+      "title": "Veelgestelde Vragen",
+      "description": "Antwoorden op de meest gestelde vragen over onze telefoonhoesje printers, verhuur en evenementen."
+    },
+    "overOns": {
+      "title": "Over TheArtiCase",
+      "description": "Lees meer over TheArtiCase: custom telefoonhoesjes bedrukt op locatie voor events en bedrijven."
+    },
+    "zakelijk": {
+      "title": "Zakelijke Oplossingen",
+      "description": "Branded telefoonhoesjes voor bedrijven, events en marketingcampagnes."
+    },
+    "partner": {
+      "title": "Partner Worden",
+      "description": "Word partner van TheArtiCase en bied onze printers aan bij jouw klanten."
+    }
+  },
+  "nav": {
+    "home": "Home",
+    "verhuur": "Verhuur",
+    "machines": "Machines",
+    "evenementen": "Evenementen",
+    "zakelijk": "Zakelijk",
+    "webshop": "Webshop",
+    "overOns": "Over ons",
+    "contact": "Contact",
+    "faq": "FAQ",
+    "blog": "Blog",
+    "menuOpen": "Menu openen",
+    "menuClose": "Menu sluiten"
+  },
+  "footer": {
+    "tagline": "Custom telefoonhoesjes bedrukt op locatie. De perfecte activiteit voor elk evenement.",
+    "servicesHeading": "Diensten",
+    "eventsHeading": "Evenementen",
+    "contactHeading": "Contact",
+    "privacy": "Privacybeleid",
+    "terms": "Algemene Voorwaarden",
+    "rights": "Alle rechten voorbehouden",
+    "disclaimer": "Prijzen zijn indicatief. Neem contact op voor een voorstel op maat. Aan de inhoud van deze website kunnen geen rechten worden ontleend.",
+    "faqLink": "Veelgestelde Vragen",
+    "brochure": "Brochure",
+    "partner": "Partner Worden"
+  },
+  "common": {
+    "contactUs": "Neem contact op",
+    "requestQuote": "Offerte Aanvragen",
+    "requestQuoteShort": "Vraag offerte aan",
+    "whatsapp": "WhatsApp",
+    "callNow": "Bel nu",
+    "learnMore": "Meer informatie",
+    "readMore": "Lees meer",
+    "viewAll": "Bekijk alles",
+    "getStarted": "Start nu",
+    "from": "Vanaf",
+    "perHalfDay": "per dagdeel",
+    "guests": "gasten",
+    "popular": "Populair",
+    "moreInfo": "Meer informatie",
+    "viewMachine": "Bekijk machine",
+    "bookNow": "Boek nu",
+    "home": "Home"
+  },
+  "languageSwitcher": {
+    "label": "Taal",
+    "nl": "Nederlands",
+    "en": "English"
+  },
+  "heroVideo": {
+    "badge": "Nieuw in Nederland",
+    "rotatingWords": [
+      { "text": "Bruiloft", "emoji": "💍" },
+      { "text": "Festival", "emoji": "🎉" },
+      { "text": "Bedrijfsfeest", "emoji": "🏢" },
+      { "text": "Verjaardag", "emoji": "🎂" },
+      { "text": "Beurs", "emoji": "📸" }
+    ],
+    "caseTypes": ["TPU", "Silicone", "Hardcase"],
+    "floatingCta": "Ontwerp je hoesje",
+    "titleLine1": "Custom Hoesjes voor je",
+    "subtitleLine1": "Huur een printer voor je evenement of bestel direct online.",
+    "subtitleHighlight": "Binnen 2,5 minuten klaar",
+    "subtitleLine2": " — voor 150+ telefoonmodellen.",
+    "cta": {
+      "order": "Direct Bestellen",
+      "design": "Ontwerp Nu",
+      "rent": "Verhuur"
+    },
+    "pointer": "Print je eigen custom-made hoesje — ontwerp het nu!",
+    "trust": {
+      "ready": "Klaar in 2,5 min",
+      "models": "150+ modellen",
+      "everywhere": "Heel Nederland",
+      "online": "Ook online te bestellen"
+    },
+    "heroAlt": "TheArtiCase telefoonhoesje printer op een evenement"
+  },
+  "uspGrid": {
+    "usps": [
+      { "title": "Klaar in 60 Seconden", "description": "Je kiest een foto, wij printen het. Een minuut later heb je een hoesje in je hand." },
+      { "title": "150+ Telefoonmodellen", "description": "iPhone, Samsung, Huawei, Xiaomi — we hebben voor vrijwel elke telefoon een passend hoesje." },
+      { "title": "Door Heel Nederland", "description": "We komen bij je op locatie, van Groningen tot Maastricht. Opbouw, bediening en afbouw doen wij." },
+      { "title": "Eigen Foto of Design", "description": "Upload je eigen foto, gebruik een template, of laat gasten ter plekke een selfie maken." }
+    ]
+  },
+  "servicesOverview": {
+    "titlePre": "Onze",
+    "titleHighlight": "Diensten",
+    "subtitle": "Verhuur voor je evenement, of gewoon een hoesje bestellen voor thuis.",
+    "services": [
+      {
+        "title": "Machine Verhuur",
+        "subtitle": "Wij komen naar jou",
+        "description": "We komen met de printer naar jouw locatie. Operator, hoesjes en inkt zijn inbegrepen — jij hoeft niks te regelen.",
+        "cta": "Bekijk Opties",
+        "stats": [
+          { "value": "150+", "label": "Modellen" },
+          { "value": "2,5 min", "label": "Per hoesje" }
+        ]
+      },
+      {
+        "title": "Evenementen",
+        "subtitle": "Bruiloften, festivals & meer",
+        "description": "Op bruiloften, bedrijfsfeesten en festivals staan gasten in de rij. Het hoesje nemen ze mee naar huis.",
+        "cta": "Evenementen Bekijken",
+        "stats": [
+          { "value": "20+", "label": "Events" },
+          { "value": "5★", "label": "Reviews" }
+        ]
+      },
+      {
+        "title": "Webshop",
+        "subtitle": "Bestel vanuit huis",
+        "description": "Upload je foto, kies je telefoonmodel en we sturen het hoesje binnen 3 werkdagen.",
+        "cta": "Naar Webshop",
+        "stats": [
+          { "value": "€19,95", "label": "Vanaf" },
+          { "value": "3 dagen", "label": "Levering" }
+        ]
+      }
+    ]
+  },
+  "howItWorks": {
+    "titlePre": "Hoe Werkt",
+    "titleHighlight": "Het?",
+    "subtitle": "In 4 simpele stappen naar je eigen custom telefoonhoesje",
+    "steps": [
+      { "title": "Kies Je Telefoon", "description": "Selecteer je merk en model. We ondersteunen 150+ telefoons." },
+      { "title": "Maak Je Design", "description": "Upload een eigen foto, maak een selfie, of kies een template." },
+      { "title": "Wij Printen", "description": "De machine print je design met UV-inkt direct op het hoesje." },
+      { "title": "Meenemen", "description": "Binnen 2,5 minuten is je hoesje klaar. Droog, krasbestendig, en van jou." }
+    ]
+  },
+  "caseTypes": {
+    "titlePre": "Kies jouw",
+    "titleHighlight": "Type Hoesje",
+    "subtitle": "Wij printen op 3 soorten hoesjes. Elk type is beschikbaar voor 150+ telefoonmodellen.",
+    "imageAlt": "Drie types telefoonhoesjes: TPU, silicone en hardcase",
+    "cta": "Ontwerp jouw hoesje",
+    "types": [
+      {
+        "name": "TPU Hoesje",
+        "description": "Flexibel en schokbestendig. Lichtgewicht bescherming met jouw eigen design.",
+        "features": ["Flexibel materiaal", "Schokbestendig", "Alle telefoonmodellen"]
+      },
+      {
+        "name": "Silicone Hoesje",
+        "description": "Zacht aanvoelend met stevige grip. Jouw design op een hoesje dat lekker in de hand ligt.",
+        "features": ["Zachte grip", "Krasbestendig", "Stootabsorberend"]
+      },
+      {
+        "name": "Hardcase (PC)",
+        "description": "Stevig polycarbonaat met scherpe printresultaten. Voor de scherpste kleuren en details.",
+        "features": ["Stevig polycarbonaat", "Scherpste print", "Slanke pasvorm"]
+      }
+    ]
+  },
+  "ctaSection": {
+    "defaultTitle": "Zullen we even bellen?",
+    "defaultDescription": "Vertel ons over je evenement en we denken met je mee. Offerte is altijd vrijblijvend.",
+    "defaultCta": "Offerte Aanvragen",
+    "whatsappCta": "WhatsApp Ons",
+    "heroAlt": "TheArtiCase telefoonhoesje printer op een evenement"
+  },
+  "ctaBanner": {
+    "defaultCta": "Offerte Aanvragen"
+  },
+  "statsCounter": {
+    "stats": [
+      { "label": "Evenementen" },
+      { "label": "Hoesjes Geprint" },
+      { "label": "Telefoonmodellen" },
+      { "label": "Machines Beschikbaar" }
+    ]
+  },
+  "heroSimple": {
+    "imageFallback": "Afbeelding volgt"
+  },
+  "heroSplit": {
+    "defaultCta": "Offerte Aanvragen",
+    "imageFallback": "Afbeelding volgt"
+  },
+  "heroZakelijk": {
+    "badge": "B2B Oplossingen",
+    "titleLine1": "Versterk je",
+    "titleLine2": "Merk & Events",
+    "subtitleBefore": "Branded telefoonhoesjes als marketingtool. Jouw logo, jouw design,",
+    "subtitleAfter": " direct geprint op events.",
+    "ctaQuote": "Zakelijke Offerte",
+    "ctaOptions": "Opties Bekijken",
+    "badges": [
+      { "text": "Bedrijfsevenementen" },
+      { "text": "Team Building" },
+      { "text": "Merkactivaties" }
+    ],
+    "stats": [
+      { "value": "20+", "label": "Evenementen" },
+      { "value": "4000+", "label": "Hoesjes geprint" },
+      { "value": "2", "label": "Machines beschikbaar" }
+    ],
+    "scroll": "Scroll"
+  },
+  "eventTypes": {
+    "titlePre": "Perfect voor Elk",
+    "titleHighlight": "Evenement",
+    "subtitle": "Van intieme bruiloften tot grote festivals — wij hebben de juiste oplossing.",
+    "more": "Meer Info"
+  },
+  "blogPreview": {
+    "titlePre": "Laatste",
+    "titleHighlight": "Artikelen",
+    "read": "Lees Meer",
+    "all": "Alle Artikelen",
+    "locale": "nl-NL"
+  },
+  "techShowcase": {
+    "titlePre": "Professionele",
+    "titleHighlight": "Technologie",
+    "subtitle": "Onze machines worden met de grootste zorg gebouwd en getest",
+    "imageAlt": "De technologie achter onze telefoonhoesje printers — assemblage, showroom en elektronica",
+    "highlights": [
+      { "label": "UV-LED Printtechnologie", "sublabel": "Industriële kwaliteit" },
+      { "label": "Getest op 150+ Modellen", "sublabel": "Perfecte pasvorm" },
+      { "label": "Nederlandse Service", "sublabel": "Altijd support" },
+      { "label": "Print in <60 Seconden", "sublabel": "Razendsnel resultaat" }
+    ]
+  },
+  "comparisonTable": {
+    "titlePre": "TheArtiCase vs",
+    "titleHighlight": "Fotobooth",
+    "subtitle": "Waarom een telefoonhoesje printer beter is dan een fotobooth",
+    "headers": { "feature": "Feature", "artiCase": "TheArtiCase", "fotobooth": "Fotobooth" },
+    "features": [
+      "Fysiek cadeau mee naar huis",
+      "Direct klaar (2,5 min)",
+      "Dagelijks bruikbaar na event",
+      "Volledig personaliseerbaar",
+      "Branding met bedrijfslogo",
+      "Compact formaat beschikbaar",
+      "Geschikt voor alle leeftijden",
+      "Social media sharing",
+      "Uniek concept in Nederland",
+      "Hoge waargenomen waarde"
+    ]
+  },
+  "pricingTable": {
+    "defaultTitle": "Transparante Prijzen",
+    "popular": "Meest Gekozen",
+    "custom": "Op Maat"
+  },
+  "faq": {
+    "defaultTitle": "Veelgestelde Vragen"
+  },
+  "videoShowcase": {
+    "titlePre": "Bekijk het",
+    "titleHighlight": "in Actie",
+    "subtitle": "Zo ziet het eruit",
+    "videos": [
+      "Blije klanten met hun custom hoesje",
+      "Klant toont custom hoesje",
+      "Custom print in actie",
+      "Hoesje direct klaar",
+      "Happy customer",
+      "Onze mooiste prints",
+      "Tevreden klant op evenement",
+      "Unieke hoesjes op maat",
+      "Custom design moment",
+      "Feestelijke sfeer bij de machine",
+      "Unboxing van een custom hoesje",
+      "Hoesjes in alle kleuren",
+      "Print details van dichtbij"
+    ]
+  },
+  "videoReel": {
+    "defaultTitle": "Bekijk het",
+    "defaultHighlight": "in Actie"
+  },
+  "gallery": {
+    "defaultTitle": "Onze Creaties"
+  },
+  "cookieConsent": {
+    "heading": "Cookies",
+    "bodyBefore": "Wij gebruiken cookies om je ervaring te verbeteren. Lees ons ",
+    "link": "privacybeleid",
+    "bodyAfter": ".",
+    "decline": "Weigeren",
+    "accept": "Accepteren"
+  },
+  "whatsapp": {
+    "closeLabel": "Sluiten",
+    "tooltipTitle": "Hoi! Kunnen we je helpen?",
+    "tooltipSub": "Meestal antwoord binnen 5 min",
+    "ariaLabel": "Chat via WhatsApp"
+  },
+  "contactForm": {
+    "errors": {
+      "nameMin": "Vul je naam in",
+      "emailInvalid": "Vul een geldig e-mailadres in",
+      "subjectRequired": "Selecteer een onderwerp",
+      "messageMin": "Vul een bericht in",
+      "sendFailed": "Er ging iets mis. Probeer het opnieuw of neem contact op via WhatsApp."
+    },
+    "success": {
+      "title": "Bericht Verzonden!",
+      "body": "We nemen zo snel mogelijk contact met je op."
+    },
+    "labels": {
+      "name": "Naam *",
+      "email": "E-mail *",
+      "phone": "Telefoon",
+      "subject": "Onderwerp *",
+      "message": "Bericht *"
+    },
+    "placeholders": {
+      "name": "Je naam",
+      "email": "je@email.nl",
+      "phone": "06 1234 5678",
+      "select": "Selecteer...",
+      "message": "Je bericht..."
+    },
+    "subjects": {
+      "verhuur": "Verhuur informatie",
+      "offerte": "Offerte aanvragen",
+      "webshop": "Webshop vraag",
+      "samenwerking": "Samenwerking",
+      "anders": "Anders"
+    },
+    "submit": "Verstuur Bericht",
+    "submitting": "Verzenden..."
+  },
+  "offerteForm": {
+    "errors": {
+      "nameMin": "Vul je naam in",
+      "emailInvalid": "Vul een geldig e-mailadres in",
+      "phoneMin": "Vul een geldig telefoonnummer in",
+      "eventTypeRequired": "Selecteer een type evenement",
+      "messageMin": "Vertel ons iets meer over je evenement",
+      "sendFailed": "Er ging iets mis. Probeer het opnieuw of neem contact op via WhatsApp."
+    },
+    "success": {
+      "title": "Bedankt voor je aanvraag!",
+      "body": "We nemen binnen 24 uur contact met je op."
+    },
+    "labels": {
+      "name": "Naam *",
+      "email": "E-mail *",
+      "phone": "Telefoon *",
+      "company": "Bedrijf",
+      "eventType": "Type Evenement *",
+      "date": "Datum",
+      "guests": "Aantal Gasten",
+      "machine": "Voorkeur Machine",
+      "message": "Bericht *"
+    },
+    "placeholders": {
+      "name": "Je volledige naam",
+      "email": "je@email.nl",
+      "phone": "06 1234 5678",
+      "company": "Optioneel",
+      "select": "Selecteer...",
+      "message": "Vertel ons over je evenement..."
+    },
+    "eventTypes": {
+      "bruiloft": "Bruiloft",
+      "bedrijfsfeest": "Bedrijfsfeest",
+      "festival": "Festival",
+      "beurs": "Beurs / Expo",
+      "verjaardag": "Verjaardag",
+      "anders": "Anders"
+    },
+    "machineOptions": {
+      "none": "Geen voorkeur",
+      "modelV": "ArtiCase Pro",
+      "modelP": "ArtiCase Go",
+      "beide": "Beide / Advies gewenst"
+    },
+    "submit": "Offerte Aanvragen",
+    "submitting": "Verzenden...",
+    "disclaimer": "We reageren binnen 24 uur. Je gegevens worden niet gedeeld met derden."
+  }
+}

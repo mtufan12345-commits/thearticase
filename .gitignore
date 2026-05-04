@@ -1,0 +1,80 @@
+# Dependencies
+node_modules/
+backend/vendor/
+
+# Build output
+.next/
+out/
+backend/public/build/
+backend/public/hot
+backend/public/css/filament/
+backend/public/js/filament/
+
+# Env files (NEVER commit secrets)
+.env
+.env.*
+!.env.example
+backend/.env
+backend/.env.*
+!backend/.env.example
+
+# IDE / editor
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+backend/storage/logs/*.log
+notifications.log
+
+# Laravel storage (per-deployment)
+backend/storage/app/private/
+backend/storage/app/public/
+backend/storage/framework/cache/
+backend/storage/framework/sessions/
+backend/storage/framework/views/
+backend/storage/framework/testing/
+backend/bootstrap/cache/*.php
+
+# PHPUnit
+backend/phpunit.result.cache
+backend/.phpunit.result.cache
+
+# Composer / npm
+backend/composer.phar
+package-lock.json.bak
+
+# Backup files (created during dev)
+*.bak
+*.bak.*
+*-bak
+*.maintenance-bak
+*.test-bak
+
+# Customer uploaded designs (privacy + size)
+public/designs/
+
+# TypeScript build info
+tsconfig.tsbuildinfo
+*.tsbuildinfo
+
+# Mac
+.DS_Store
+
+# Local-only artifacts
+/tmp/
+
+# Heavy media — host op disk/CDN, niet in git
+public/images/videos/*.mp4
+public/images/videos/*.webm
+public/videos/*.mp4
+public/videos/*.webm
+*.mp4
+*.webm
+
+# But allow tiny demo videos / posters
+!public/videos/*-poster.webp

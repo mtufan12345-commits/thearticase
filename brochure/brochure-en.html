@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TheArtiCase — Brochure</title>
+  <style>
+    @page { size: A4; margin: 0; }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+      color: #1a1a1a;
+      line-height: 1.55;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    .page {
+      width: 210mm;
+      min-height: 297mm;
+      margin: 0 auto;
+      page-break-after: always;
+      position: relative;
+      overflow: hidden;
+    }
+    .page:last-child { page-break-after: auto; }
+
+    .cover {
+      background: linear-gradient(160deg, #1A0533 0%, #2D0A5E 45%, #6B21A8 75%, #EC4899 100%);
+      color: white;
+      padding: 30mm 20mm 20mm 20mm;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .cover-text { text-align: center; max-width: 520px; margin: 0 auto; }
+    .cover h1 { font-size: 34px; font-weight: 700; line-height: 1.15; margin-bottom: 14px; }
+    .cover-desc { font-size: 14px; color: rgba(255,255,255,0.8); line-height: 1.55; }
+    .cover-photos { display: flex; gap: 10px; justify-content: center; margin-top: 24px; }
+    .cover-photos img { width: 23%; height: 130px; object-fit: cover; border-radius: 10px; border: 2px solid rgba(255,255,255,0.15); }
+    .cover-stats { display: flex; gap: 32px; margin-top: 24px; padding-top: 18px; border-top: 1px solid rgba(255,255,255,0.15); }
+    .cover-stat-num { font-size: 26px; font-weight: 700; display: block; }
+    .cover-stat-label { font-size: 10px; color: rgba(255,255,255,0.55); text-transform: uppercase; letter-spacing: 0.5px; }
+    .cover-footer { display: flex; justify-content: space-between; align-items: flex-end; padding-top: 20px; border-top: 1px solid rgba(255,255,255,0.15); margin-top: auto; }
+    .cover-logo { font-size: 22px; font-weight: 700; }
+    .cover-logo span { color: #EC4899; }
+    .cover-contact { text-align: right; font-size: 10px; color: rgba(255,255,255,0.7); line-height: 1.7; }
+    .cover-contact strong { color: white; }
+
+    .inner { padding: 18mm 20mm; }
+    .badge { display: inline-block; background: #F3E8FF; color: #6B21A8; border-radius: 3px; padding: 3px 10px; font-size: 9px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; margin-bottom: 10px; }
+    .title { font-size: 26px; font-weight: 700; color: #1A0533; line-height: 1.2; margin-bottom: 6px; }
+    .subtitle { font-size: 12px; color: #666; max-width: 460px; margin-bottom: 18px; }
+
+    .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+    .card { background: #F8F8F8; border: 1px solid #EFEFEF; border-radius: 8px; padding: 16px; }
+    .card h3 { font-size: 13px; font-weight: 700; color: #1A0533; margin-bottom: 4px; }
+    .card p { font-size: 11px; color: #555; line-height: 1.5; }
+    .card-num { width: 28px; height: 28px; background: #6B21A8; color: white; border-radius: 6px; display: flex; align-items: center; justify-content: center; font-size: 13px; font-weight: 700; margin-bottom: 10px; }
+    .card-dark { background: linear-gradient(135deg, #6B21A8, #EC4899); color: white; border: none; grid-column: 1 / -1; display: flex; align-items: center; gap: 16px; padding: 20px; border-radius: 10px; }
+    .card-dark h3 { color: white; font-size: 15px; }
+    .card-dark p { color: rgba(255,255,255,0.9); font-size: 12px; }
+    .card-dark .card-num { background: rgba(255,255,255,0.2); }
+
+    .photo-banner { border-radius: 8px; overflow: hidden; height: 120px; margin-bottom: 14px; }
+    .photo-banner img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .specs-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+    .spec-card { border: 1.5px solid #E8E8E8; border-radius: 10px; overflow: hidden; }
+    .spec-card.primary { border-color: #6B21A8; }
+    .spec-head { padding: 14px; background: #FAFAFA; text-align: center; }
+    .spec-card.primary .spec-head { background: #1A0533; color: white; }
+    .spec-label-sm { display: inline-block; background: #EC4899; color: white; border-radius: 3px; padding: 2px 8px; font-size: 8px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 6px; }
+    .spec-name { font-size: 18px; font-weight: 700; }
+    .spec-tag { font-size: 10px; color: #888; margin-top: 2px; }
+    .spec-card.primary .spec-tag { color: rgba(255,255,255,0.6); }
+    .spec-body { padding: 14px; }
+    .spec-row { display: flex; justify-content: space-between; padding: 5px 0; border-bottom: 1px solid #F3F3F3; font-size: 11px; }
+    .spec-row:last-child { border-bottom: none; }
+    .spec-row .label { color: #888; }
+    .spec-row .val { color: #1A0533; font-weight: 600; }
+    .features-row { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 14px; }
+    .feat { display: flex; align-items: flex-start; gap: 6px; font-size: 10px; color: #444; }
+    .feat-check { color: #6B21A8; font-weight: 700; font-size: 12px; flex-shrink: 0; }
+
+    .steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin-bottom: 20px; }
+    .step { text-align: center; }
+    .step-n { width: 36px; height: 36px; border-radius: 50%; background: #6B21A8; color: white; display: flex; align-items: center; justify-content: center; font-size: 15px; font-weight: 700; margin: 0 auto 8px; }
+    .step h3 { font-size: 12px; font-weight: 700; color: #1A0533; margin-bottom: 3px; }
+    .step p { font-size: 10px; color: #666; line-height: 1.4; }
+
+    .results-section { background: #F8F8F8; border-radius: 10px; padding: 16px; margin-bottom: 16px; }
+    .results-section h3 { font-size: 14px; font-weight: 700; color: #1A0533; margin-bottom: 10px; }
+    .results-photos { display: flex; gap: 10px; }
+    .results-photos img { flex: 1; height: 220px; object-fit: cover; border-radius: 8px; }
+
+    .cta-box { background: #1A0533; border-radius: 10px; padding: 22px; color: white; display: grid; grid-template-columns: 1fr 1fr; gap: 20px; align-items: center; margin-top: auto; }
+    .cta-box h2 { font-size: 18px; font-weight: 700; margin-bottom: 6px; }
+    .cta-box p { font-size: 11px; color: rgba(255,255,255,0.7); line-height: 1.5; }
+    .cta-web { display: inline-block; margin-top: 10px; background: #6B21A8; color: white; border-radius: 5px; padding: 6px 14px; font-size: 11px; font-weight: 600; }
+    .contact-rows { display: flex; flex-direction: column; gap: 8px; }
+    .c-row { display: flex; align-items: center; gap: 8px; font-size: 11px; }
+    .c-icon { width: 28px; height: 28px; background: rgba(255,255,255,0.1); border-radius: 6px; display: flex; align-items: center; justify-content: center; font-size: 12px; flex-shrink: 0; }
+    .c-row strong { display: block; font-weight: 600; }
+    .c-row span { font-size: 9px; color: rgba(255,255,255,0.5); }
+
+    @media print { body { margin: 0; } .page { margin: 0; box-shadow: none; } }
+    @media screen { body { background: #E0E0E0; padding: 16px 0; } .page { box-shadow: 0 2px 16px rgba(0,0,0,0.12); margin: 16px auto; } }
+  </style>
+</head>
+<body>
+
+  <!-- PAGE 1: COVER -->
+  <div class="page cover">
+    <div class="cover-text">
+      <h1>Self-service phone case printer for your location</h1>
+      <p class="cover-desc">
+        TheArtiCase deploys vending machines that let visitors design and print a personalized phone case on the spot. We are the first provider of this concept in the Netherlands.
+      </p>
+    </div>
+
+    <div class="cover-photos">
+      <img src="case-1.jpg" alt="Printed cases">
+      <img src="case-2.jpg" alt="Case in hand">
+      <img src="case-3.jpg" alt="Custom printed case">
+      <img src="case-4.jpg" alt="Case with phone">
+    </div>
+
+    <div class="cover-stats">
+      <div>
+        <span class="cover-stat-num">€0</span>
+        <span class="cover-stat-label">Investment</span>
+      </div>
+      <div>
+        <span class="cover-stat-num">2.5 min</span>
+        <span class="cover-stat-label">Production time</span>
+      </div>
+      <div>
+        <span class="cover-stat-num">150+</span>
+        <span class="cover-stat-label">Phone models</span>
+      </div>
+      <div>
+        <span class="cover-stat-num">40/hr</span>
+        <span class="cover-stat-label">Throughput</span>
+      </div>
+      <div>
+        <span class="cover-stat-num">Full color</span>
+        <span class="cover-stat-label">UV-LED photo print</span>
+      </div>
+    </div>
+
+    <div class="cover-footer">
+      <div class="cover-logo">The<span>Arti</span>Case</div>
+      <div class="cover-contact">
+        <strong>Josof Abibzay</strong><br>
+        +31 6 5885 6578<br>
+        info@thearticase.nl<br>
+        www.thearticase.nl
+      </div>
+    </div>
+  </div>
+
+  <!-- PAGE 2: VALUE PROPOSITION -->
+  <div class="page inner">
+    <div class="badge">Proposition</div>
+    <div class="title">Maximize revenue per m²<br>with zero operational effort</div>
+    <div class="subtitle">
+      What does a TheArtiCase machine deliver for your location? More revenue, more engagement, more visitors — all without any investment, staff or operational effort on your part.
+    </div>
+
+    <div class="grid-2">
+      <div class="card">
+        <div class="card-num">1</div>
+        <h3>First in the Netherlands</h3>
+        <p>TheArtiCase is the first and only provider of this concept in the Netherlands. No direct competition — your location offers visitors something they can't find anywhere else. That attracts attention, creates buzz and sets you apart.</p>
+      </div>
+      <div class="card">
+        <div class="card-num">2</div>
+        <h3>Direct revenue from available m²</h3>
+        <p>Generate extra income through revenue sharing or a fixed monthly fee. The machine pays for itself from day one — you invest nothing, but profit directly from every printed case.</p>
+      </div>
+      <div class="card">
+        <div class="card-num">3</div>
+        <h3>Zero investment, zero staff</h3>
+        <p>TheArtiCase delivers, installs and fully manages the machine. The system is 100% self-service via a large touchscreen. Your location doesn't need to allocate staff or budget.</p>
+      </div>
+      <div class="card">
+        <div class="card-num">4</div>
+        <h3>More visitors, longer dwell time</h3>
+        <p>The machine is an interactive attraction that draws visitors in and keeps them longer. Customers design their own case, take selfies and share the result on social media — free exposure for your location.</p>
+      </div>
+      <div class="card">
+        <div class="card-num">5</div>
+        <h3>Fully managed from A to Z</h3>
+        <p>TheArtiCase handles everything: transport, installation, restocking of cases and ink, technical maintenance, software updates and fault service. You literally don't have to arrange anything.</p>
+      </div>
+      <div class="card">
+        <div class="card-num">6</div>
+        <h3>Your branding, your look</h3>
+        <p>The full machine wrapping and on-screen interface are tailored to match the branding, campaigns or seasonal promotions of your location. The machine feels like part of your venue.</p>
+      </div>
+      <div class="card card-dark">
+        <div class="card-num">7</div>
+        <div>
+          <h3>Pricing &amp; terms fully customized</h3>
+          <p>No fixed price list, no standard contract. Every location is different — that's why TheArtiCase creates a tailored proposal for each partner. Think: revenue sharing or a fixed monthly fee, short or long term, seasonal placement, and full branding in your house style. Everything is negotiable and determined together.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- PAGE 3: SPECS -->
+  <div class="page inner">
+    <div class="badge">Technical specifications</div>
+    <div class="title">Available models</div>
+    <div class="subtitle">Two machine types with the same print technology. The choice depends on available space and expected volume.</div>
+
+    <div class="photo-banner">
+      <img src="machines-overview.jpg" alt="ArtiCase machines">
+    </div>
+
+    <div class="specs-grid">
+      <div class="spec-card primary">
+        <div class="spec-head">
+          <div class="spec-label-sm">Suited for high volumes</div>
+          <div class="spec-name">ArtiCase Pro</div>
+          <div class="spec-tag">Fully automatic print station</div>
+        </div>
+        <div class="spec-body">
+          <div class="spec-row"><span class="label">Dimensions</span><span class="val">130 x 243 x 88 cm</span></div>
+          <div class="spec-row"><span class="label">Weight</span><span class="val">330 kg</span></div>
+          <div class="spec-row"><span class="label">Capacity</span><span class="val">588 cases</span></div>
+          <div class="spec-row"><span class="label">Power</span><span class="val">450W (110-220V)</span></div>
+          <div class="spec-row"><span class="label">Print</span><span class="val">CMYK+ UV-LED</span></div>
+          <div class="spec-row"><span class="label">Material</span><span class="val">TPU / Silicone / PC</span></div>
+          <div class="spec-row"><span class="label">Payment</span><span class="val">Credit card, contactless</span></div>
+          <div class="spec-row"><span class="label">Throughput</span><span class="val">Up to 40 units/hr</span></div>
+        </div>
+      </div>
+      <div class="spec-card">
+        <div class="spec-head">
+          <div class="spec-name">ArtiCase Go</div>
+          <div class="spec-tag">Compact and versatile</div>
+        </div>
+        <div class="spec-body">
+          <div class="spec-row"><span class="label">Dimensions</span><span class="val">85 x 92 x 201 cm</span></div>
+          <div class="spec-row"><span class="label">Weight</span><span class="val">250 kg</span></div>
+          <div class="spec-row"><span class="label">Capacity</span><span class="val">315 cases</span></div>
+          <div class="spec-row"><span class="label">Power</span><span class="val">450W (110-220V)</span></div>
+          <div class="spec-row"><span class="label">Print</span><span class="val">CMYK+ UV-LED</span></div>
+          <div class="spec-row"><span class="label">Material</span><span class="val">TPU / Silicone / PC</span></div>
+          <div class="spec-row"><span class="label">Payment</span><span class="val">Credit card, contactless</span></div>
+          <div class="spec-row"><span class="label">Throughput</span><span class="val">Up to 25 units/hr</span></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="features-row">
+      <div class="feat"><span class="feat-check">&#10003;</span>Large touchscreen for self-service</div>
+      <div class="feat"><span class="feat-check">&#10003;</span>Credit card and contactless payment</div>
+      <div class="feat"><span class="feat-check">&#10003;</span>Multiple case types incl. 3D print</div>
+      <div class="feat"><span class="feat-check">&#10003;</span>Custom wrapping and branded interface</div>
+      <div class="feat"><span class="feat-check">&#10003;</span>Standard power outlet sufficient</div>
+      <div class="feat"><span class="feat-check">&#10003;</span>Temporary or permanent placement</div>
+    </div>
+  </div>
+
+  <!-- PAGE 4: PROCESS + RESULTS + CONTACT -->
+  <div class="page inner" style="display:flex;flex-direction:column;">
+    <div class="badge">Process</div>
+    <div class="title">From contact to operational machine</div>
+    <div class="subtitle">The process from initial conversation to a running machine at your location.</div>
+
+    <div class="steps">
+      <div class="step">
+        <div class="step-n">1</div>
+        <h3>Introduction</h3>
+        <p>Discussion of your location, visitor volume and available space.</p>
+      </div>
+      <div class="step">
+        <div class="step-n">2</div>
+        <h3>Tailored proposal</h3>
+        <p>Together we discuss the needs of both parties and create a fitting proposal.</p>
+      </div>
+      <div class="step">
+        <div class="step-n">3</div>
+        <h3>Installation</h3>
+        <p>Delivery and installation by our team. No action required from you.</p>
+      </div>
+      <div class="step">
+        <div class="step-n">4</div>
+        <h3>Operational</h3>
+        <p>The machine is active. We maintain it, you receive your compensation.</p>
+      </div>
+    </div>
+
+    <div class="results-section">
+      <h3>Customer results</h3>
+      <div class="results-photos">
+        <img src="result-1.jpg" alt="Skateboard design case">
+        <img src="result-2.jpg" alt="Selfie case">
+        <img src="result-3.jpg" alt="Couple photo case">
+        <img src="result-4.jpg" alt="Spider-Man case">
+      </div>
+    </div>
+
+    <div class="cta-box">
+      <div>
+        <h2>Free location assessment</h2>
+        <p>TheArtiCase will gladly assess whether your location is suitable. Contact us for a no-obligation consultation and tailored proposal.</p>
+        <div class="cta-web">www.thearticase.nl</div>
+      </div>
+      <div class="contact-rows">
+        <div class="c-row">
+          <div class="c-icon">&#128100;</div>
+          <div><strong>Josof Abibzay</strong><span>Founder</span></div>
+        </div>
+        <div class="c-row">
+          <div class="c-icon">&#128222;</div>
+          <div><strong>+31 6 5885 6578</strong><span>Mon-Fri 09:00-18:00</span></div>
+        </div>
+        <div class="c-row">
+          <div class="c-icon">&#9993;</div>
+          <div><strong>info@thearticase.nl</strong></div>
+        </div>
+        <div class="c-row">
+          <div class="c-icon">&#127968;</div>
+          <div><strong>The Hague</strong><span>Nationwide coverage</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>

@@ -1,0 +1,541 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TheArtiCase — Brochure</title>
+  <style>
+    @page { size: A4; margin: 0; }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+      color: #1a1a1a;
+      line-height: 1.55;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    .page {
+      width: 210mm;
+      min-height: 297mm;
+      margin: 0 auto;
+      page-break-after: always;
+      position: relative;
+      overflow: hidden;
+    }
+    .page:last-child { page-break-after: auto; }
+
+    /* ===== COVER ===== */
+    .cover {
+      background: linear-gradient(160deg, #1A0533 0%, #2D0A5E 45%, #6B21A8 75%, #EC4899 100%);
+      color: white;
+      padding: 30mm 20mm 20mm 20mm;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .cover-text {
+      text-align: center;
+      max-width: 520px;
+      margin: 0 auto;
+    }
+    .cover h1 {
+      font-size: 34px;
+      font-weight: 700;
+      line-height: 1.15;
+      margin-bottom: 14px;
+    }
+    .cover-desc {
+      font-size: 14px;
+      color: rgba(255,255,255,0.8);
+      line-height: 1.55;
+    }
+    .cover-photos {
+      display: flex;
+      gap: 10px;
+      justify-content: center;
+      margin-top: 24px;
+    }
+    .cover-photos img {
+      width: 23%;
+      height: 130px;
+      object-fit: cover;
+      border-radius: 10px;
+      border: 2px solid rgba(255,255,255,0.15);
+    }
+
+    .cover-stats {
+      display: flex;
+      gap: 32px;
+      margin-top: 24px;
+      padding-top: 18px;
+      border-top: 1px solid rgba(255,255,255,0.15);
+    }
+    .cover-stat-num { font-size: 26px; font-weight: 700; display: block; }
+    .cover-stat-label { font-size: 10px; color: rgba(255,255,255,0.55); text-transform: uppercase; letter-spacing: 0.5px; }
+
+    .cover-footer {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      padding-top: 20px;
+      border-top: 1px solid rgba(255,255,255,0.15);
+      margin-top: auto;
+    }
+    .cover-logo { font-size: 22px; font-weight: 700; }
+    .cover-logo span { color: #EC4899; }
+    .cover-contact { text-align: right; font-size: 10px; color: rgba(255,255,255,0.7); line-height: 1.7; }
+    .cover-contact strong { color: white; }
+
+    /* ===== COMMON ===== */
+    .inner { padding: 18mm 20mm; }
+    .badge {
+      display: inline-block;
+      background: #F3E8FF;
+      color: #6B21A8;
+      border-radius: 3px;
+      padding: 3px 10px;
+      font-size: 9px;
+      font-weight: 700;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      margin-bottom: 10px;
+    }
+    .title {
+      font-size: 26px;
+      font-weight: 700;
+      color: #1A0533;
+      line-height: 1.2;
+      margin-bottom: 6px;
+    }
+    .subtitle {
+      font-size: 12px;
+      color: #666;
+      max-width: 460px;
+      margin-bottom: 18px;
+    }
+
+    /* ===== PAGE 2: VOORDELEN ===== */
+    .grid-2 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+    }
+    .card {
+      background: #F8F8F8;
+      border: 1px solid #EFEFEF;
+      border-radius: 8px;
+      padding: 16px;
+    }
+    .card h3 { font-size: 13px; font-weight: 700; color: #1A0533; margin-bottom: 4px; }
+    .card p { font-size: 11px; color: #555; line-height: 1.5; }
+    .card-num {
+      width: 28px; height: 28px;
+      background: #6B21A8;
+      color: white;
+      border-radius: 6px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 13px;
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+    .card-dark {
+      background: linear-gradient(135deg, #6B21A8, #EC4899);
+      color: white;
+      border: none;
+      grid-column: 1 / -1;
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      padding: 20px;
+      border-radius: 10px;
+    }
+    .card-dark h3 { color: white; font-size: 15px; }
+    .card-dark p { color: rgba(255,255,255,0.9); font-size: 12px; }
+    .card-dark .card-num { background: rgba(255,255,255,0.2); }
+
+    /* ===== PAGE 3: SPECS ===== */
+    .photo-banner {
+      border-radius: 8px;
+      overflow: hidden;
+      height: 120px;
+      margin-bottom: 14px;
+    }
+    .photo-banner img { width: 100%; height: 100%; object-fit: cover; display: block; }
+
+    .specs-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+    }
+    .spec-card {
+      border: 1.5px solid #E8E8E8;
+      border-radius: 10px;
+      overflow: hidden;
+    }
+    .spec-card.primary { border-color: #6B21A8; }
+    .spec-head {
+      padding: 14px;
+      background: #FAFAFA;
+      text-align: center;
+    }
+    .spec-card.primary .spec-head {
+      background: #1A0533;
+      color: white;
+    }
+    .spec-label-sm {
+      display: inline-block;
+      background: #EC4899;
+      color: white;
+      border-radius: 3px;
+      padding: 2px 8px;
+      font-size: 8px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      margin-bottom: 6px;
+    }
+    .spec-name { font-size: 18px; font-weight: 700; }
+    .spec-tag { font-size: 10px; color: #888; margin-top: 2px; }
+    .spec-card.primary .spec-tag { color: rgba(255,255,255,0.6); }
+    .spec-body { padding: 14px; }
+    .spec-row {
+      display: flex;
+      justify-content: space-between;
+      padding: 5px 0;
+      border-bottom: 1px solid #F3F3F3;
+      font-size: 11px;
+    }
+    .spec-row:last-child { border-bottom: none; }
+    .spec-row .label { color: #888; }
+    .spec-row .val { color: #1A0533; font-weight: 600; }
+
+    .features-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+      margin-top: 14px;
+    }
+    .feat {
+      display: flex;
+      align-items: flex-start;
+      gap: 6px;
+      font-size: 10px;
+      color: #444;
+    }
+    .feat-check { color: #6B21A8; font-weight: 700; font-size: 12px; flex-shrink: 0; }
+
+    /* ===== PAGE 4: PROCESS + CONTACT ===== */
+    .steps {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 12px;
+      margin-bottom: 20px;
+    }
+    .step { text-align: center; }
+    .step-n {
+      width: 36px; height: 36px;
+      border-radius: 50%;
+      background: #6B21A8;
+      color: white;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 15px;
+      font-weight: 700;
+      margin: 0 auto 8px;
+    }
+    .step h3 { font-size: 12px; font-weight: 700; color: #1A0533; margin-bottom: 3px; }
+    .step p { font-size: 10px; color: #666; line-height: 1.4; }
+
+    .results-section {
+      background: #F8F8F8;
+      border-radius: 10px;
+      padding: 16px;
+      margin-bottom: 16px;
+    }
+    .results-section h3 { font-size: 14px; font-weight: 700; color: #1A0533; margin-bottom: 10px; }
+    .results-photos {
+      display: flex;
+      gap: 10px;
+    }
+    .results-photos img {
+      flex: 1;
+      height: 220px;
+      object-fit: cover;
+      border-radius: 8px;
+    }
+
+    .cta-box {
+      background: #1A0533;
+      border-radius: 10px;
+      padding: 22px;
+      color: white;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+      align-items: center;
+      margin-top: auto;
+    }
+    .cta-box h2 { font-size: 18px; font-weight: 700; margin-bottom: 6px; }
+    .cta-box p { font-size: 11px; color: rgba(255,255,255,0.7); line-height: 1.5; }
+    .cta-web {
+      display: inline-block;
+      margin-top: 10px;
+      background: #6B21A8;
+      color: white;
+      border-radius: 5px;
+      padding: 6px 14px;
+      font-size: 11px;
+      font-weight: 600;
+    }
+    .contact-rows { display: flex; flex-direction: column; gap: 8px; }
+    .c-row {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 11px;
+    }
+    .c-icon {
+      width: 28px; height: 28px;
+      background: rgba(255,255,255,0.1);
+      border-radius: 6px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 12px;
+      flex-shrink: 0;
+    }
+    .c-row strong { display: block; font-weight: 600; }
+    .c-row span { font-size: 9px; color: rgba(255,255,255,0.5); }
+
+    @media print { body { margin: 0; } .page { margin: 0; box-shadow: none; } }
+    @media screen { body { background: #E0E0E0; padding: 16px 0; } .page { box-shadow: 0 2px 16px rgba(0,0,0,0.12); margin: 16px auto; } }
+  </style>
+</head>
+<body>
+
+  <!-- PAGE 1: COVER -->
+  <div class="page cover">
+    <div class="cover-text">
+      <h1>Self-service telefoonhoesje printer voor uw locatie</h1>
+      <p class="cover-desc">
+        TheArtiCase plaatst vending machines waarmee bezoekers ter plekke een gepersonaliseerd telefoonhoesje ontwerpen en laten printen. Wij zijn de eerste aanbieder van dit concept in Nederland.
+      </p>
+    </div>
+
+    <div class="cover-photos">
+      <img src="case-1.jpg" alt="Geprinte hoesjes">
+      <img src="case-2.jpg" alt="Hoesje in hand">
+      <img src="case-3.jpg" alt="Custom geprint hoesje">
+      <img src="case-4.jpg" alt="Hoesje met telefoon">
+    </div>
+
+    <div class="cover-stats">
+      <div>
+        <span class="cover-stat-num">€0</span>
+        <span class="cover-stat-label">Investering</span>
+      </div>
+      <div>
+        <span class="cover-stat-num">2,5 min</span>
+        <span class="cover-stat-label">Productietijd</span>
+      </div>
+      <div>
+        <span class="cover-stat-num">150+</span>
+        <span class="cover-stat-label">Telefoonmodellen</span>
+      </div>
+      <div>
+        <span class="cover-stat-num">40/uur</span>
+        <span class="cover-stat-label">Capaciteit</span>
+      </div>
+      <div>
+        <span class="cover-stat-num">Full color</span>
+        <span class="cover-stat-label">UV-LED fotoprint</span>
+      </div>
+    </div>
+
+    <div class="cover-footer">
+      <div class="cover-logo">The<span>Arti</span>Case</div>
+      <div class="cover-contact">
+        <strong>Josof Abibzay</strong><br>
+        +31 6 5885 6578<br>
+        info@thearticase.nl<br>
+        www.thearticase.nl
+      </div>
+    </div>
+  </div>
+
+  <!-- PAGE 2: VOORDELEN -->
+  <div class="page inner">
+    <div class="badge">Propositie</div>
+    <div class="title">Maximaliseer omzet per m²<br>zonder operationele inspanning</div>
+    <div class="subtitle">
+      Wat levert een TheArtiCase machine uw locatie concreet op? Meer omzet, meer beleving, meer bezoekers — en dat alles zonder investering, personeel of operationele inspanning van uw kant.
+    </div>
+
+    <div class="grid-2">
+      <div class="card">
+        <div class="card-num">1</div>
+        <h3>Eerste in Nederland</h3>
+        <p>TheArtiCase is de eerste en enige aanbieder van dit concept in Nederland. Geen directe concurrentie — uw locatie biedt bezoekers iets wat ze nergens anders vinden. Dat trekt aandacht, creëert buzz en onderscheidt u van andere locaties.</p>
+      </div>
+      <div class="card">
+        <div class="card-num">2</div>
+        <h3>Directe omzet uit beschikbare m²</h3>
+        <p>Genereer extra inkomsten via omzetdeling of een vast maandbedrag. De machine verdient zichzelf terug vanaf dag één — u investeert niets, maar profiteert direct van elke geprinte case.</p>
+      </div>
+      <div class="card">
+        <div class="card-num">3</div>
+        <h3>Nul investering, nul personeel</h3>
+        <p>TheArtiCase levert, installeert en beheert de machine volledig. Het systeem is 100% zelfbediening via een groot touchscreen. Uw locatie hoeft geen personeel in te zetten of budget vrij te maken.</p>
+      </div>
+      <div class="card">
+        <div class="card-num">4</div>
+        <h3>Meer bezoekers, langere verblijfsduur</h3>
+        <p>De machine is een interactieve attractie die bezoekers aantrekt en langer vasthoudt. Klanten ontwerpen hun eigen hoesje, maken selfies en delen het resultaat op social media — gratis exposure voor uw locatie.</p>
+      </div>
+      <div class="card">
+        <div class="card-num">5</div>
+        <h3>Volledig ontzorgd van A tot Z</h3>
+        <p>TheArtiCase regelt alles: transport, installatie, bevoorrading van hoesjes en inkt, technisch onderhoud, software-updates en storingsdienst. U hoeft letterlijk niets te regelen.</p>
+      </div>
+      <div class="card">
+        <div class="card-num">6</div>
+        <h3>Uw branding, uw uitstraling</h3>
+        <p>De machine wordt volledig afgestemd op uw locatie — van bestickering tot scherminterface, alles sluit aan op uw huisstijl en campagnes. Zo vormt het een natuurlijk onderdeel van uw winkelbeleving en versterkt het uw merk.</p>
+      </div>
+      <div class="card card-dark">
+        <div class="card-num">7</div>
+        <div>
+          <h3>Prijzen &amp; voorwaarden volledig op maat</h3>
+          <p>Geen vaste prijslijst, geen standaardcontract. Elke locatie is anders — daarom stelt TheArtiCase per partner een voorstel op dat past bij uw situatie. Denk aan: omzetdeling of een vast maandbedrag, korte of lange looptijd, seizoensgebonden plaatsing, en volledige branding in uw huisstijl. Alles is bespreekbaar en wordt samen bepaald.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- PAGE 3: SPECS -->
+  <div class="page inner">
+    <div class="badge">Technische specificaties</div>
+    <div class="title">Beschikbare modellen</div>
+    <div class="subtitle">Twee machinetypen met dezelfde printtechnologie. De keuze hangt af van beschikbare ruimte en verwacht volume.</div>
+
+    <div class="photo-banner">
+      <img src="machines-overview.jpg" alt="ArtiCase machines">
+    </div>
+
+    <div class="specs-grid">
+      <div class="spec-card primary">
+        <div class="spec-head">
+          <div class="spec-label-sm">Geschikt voor hoge volumes</div>
+          <div class="spec-name">ArtiCase Pro</div>
+          <div class="spec-tag">Volautomatisch printstation</div>
+        </div>
+        <div class="spec-body">
+          <div class="spec-row"><span class="label">Afmetingen</span><span class="val">130 x 243 x 88 cm</span></div>
+          <div class="spec-row"><span class="label">Gewicht</span><span class="val">330 kg</span></div>
+          <div class="spec-row"><span class="label">Capaciteit</span><span class="val">588 hoesjes</span></div>
+          <div class="spec-row"><span class="label">Vermogen</span><span class="val">450W (110-220V)</span></div>
+          <div class="spec-row"><span class="label">Print</span><span class="val">CMYK+ UV-LED</span></div>
+          <div class="spec-row"><span class="label">Materiaal</span><span class="val">TPU / Silicone / PC</span></div>
+          <div class="spec-row"><span class="label">Betaling</span><span class="val">Creditcard, contactloos</span></div>
+          <div class="spec-row"><span class="label">Doorvoer</span><span class="val">Tot 40 stuks/uur</span></div>
+        </div>
+      </div>
+      <div class="spec-card">
+        <div class="spec-head">
+          <div class="spec-name">ArtiCase Go</div>
+          <div class="spec-tag">Compact en flexibel inzetbaar</div>
+        </div>
+        <div class="spec-body">
+          <div class="spec-row"><span class="label">Afmetingen</span><span class="val">85 x 92 x 201 cm</span></div>
+          <div class="spec-row"><span class="label">Gewicht</span><span class="val">250 kg</span></div>
+          <div class="spec-row"><span class="label">Capaciteit</span><span class="val">315 hoesjes</span></div>
+          <div class="spec-row"><span class="label">Vermogen</span><span class="val">450W (110-220V)</span></div>
+          <div class="spec-row"><span class="label">Print</span><span class="val">CMYK+ UV-LED</span></div>
+          <div class="spec-row"><span class="label">Materiaal</span><span class="val">TPU / Silicone / PC</span></div>
+          <div class="spec-row"><span class="label">Betaling</span><span class="val">Creditcard, contactloos</span></div>
+          <div class="spec-row"><span class="label">Doorvoer</span><span class="val">Tot 25 stuks/uur</span></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="features-row">
+      <div class="feat"><span class="feat-check">&#10003;</span>Groot touchscreen voor zelfbediening</div>
+      <div class="feat"><span class="feat-check">&#10003;</span>Creditcard en contactloos betalen</div>
+      <div class="feat"><span class="feat-check">&#10003;</span>Meerdere soorten hoesjes incl. 3D print</div>
+      <div class="feat"><span class="feat-check">&#10003;</span>Custom wrapping en branded interface</div>
+      <div class="feat"><span class="feat-check">&#10003;</span>Gewoon stopcontact voldoende</div>
+      <div class="feat"><span class="feat-check">&#10003;</span>Tijdelijke of permanente plaatsing</div>
+    </div>
+  </div>
+
+  <!-- PAGE 4: PROCESS + RESULTAAT + CONTACT -->
+  <div class="page inner" style="display:flex;flex-direction:column;">
+    <div class="badge">Werkwijze</div>
+    <div class="title">Van contact tot operationele machine</div>
+    <div class="subtitle">Het traject van eerste gesprek tot een draaiende machine op uw locatie.</div>
+
+    <div class="steps">
+      <div class="step">
+        <div class="step-n">1</div>
+        <h3>Kennismaking</h3>
+        <p>Bespreking van uw locatie, bezoekersvolume en beschikbare ruimte.</p>
+      </div>
+      <div class="step">
+        <div class="step-n">2</div>
+        <h3>Voorstel op maat</h3>
+        <p>Samen bespreken we de wensen van beide partijen en stellen een passend voorstel op.</p>
+      </div>
+      <div class="step">
+        <div class="step-n">3</div>
+        <h3>Installatie</h3>
+        <p>Levering en installatie door ons team. Geen actie vereist van uw kant.</p>
+      </div>
+      <div class="step">
+        <div class="step-n">4</div>
+        <h3>Operationeel</h3>
+        <p>De machine is actief. Wij onderhouden, u ontvangt uw vergoeding.</p>
+      </div>
+    </div>
+
+    <div class="results-section">
+      <h3>Resultaten van klanten</h3>
+      <div class="results-photos">
+        <img src="result-1.jpg" alt="Skateboard design hoesje">
+        <img src="result-2.jpg" alt="Selfie hoesje">
+        <img src="result-3.jpg" alt="Koppel foto hoesje">
+        <img src="result-4.jpg" alt="Spider-Man hoesje">
+      </div>
+    </div>
+
+    <div class="cta-box">
+      <div>
+        <h2>Vrijblijvende locatiescan</h2>
+        <p>TheArtiCase beoordeelt graag of uw locatie geschikt is. Neem contact op voor een vrijblijvend gesprek en voorstel op maat.</p>
+        <div class="cta-web">www.thearticase.nl</div>
+      </div>
+      <div class="contact-rows">
+        <div class="c-row">
+          <div class="c-icon">&#128100;</div>
+          <div><strong>Josof Abibzay</strong><span>Oprichter</span></div>
+        </div>
+        <div class="c-row">
+          <div class="c-icon">&#128222;</div>
+          <div><strong>+31 6 5885 6578</strong><span>Ma-vr 09:00-18:00</span></div>
+        </div>
+        <div class="c-row">
+          <div class="c-icon">&#9993;</div>
+          <div><strong>info@thearticase.nl</strong></div>
+        </div>
+        <div class="c-row">
+          <div class="c-icon">&#127968;</div>
+          <div><strong>Den Haag</strong><span>Landelijke dekking</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>

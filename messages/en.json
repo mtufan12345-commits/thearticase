@@ -1,0 +1,415 @@
+{
+  "metadata": {
+    "home": {
+      "title": "TheArtiCase | Custom Phone Cases Printed On-Site",
+      "description": "Rent the ArtiCase machine for your event and print custom phone cases on site. Unique, memorable and the perfect event giveaway."
+    },
+    "verhuur": {
+      "title": "Rent a Phone Case Printer for Events",
+      "description": "Rent a phone case printer for your event. From €395 per half day, including operator and materials."
+    },
+    "contact": {
+      "title": "Contact & Request a Quote",
+      "description": "Get in touch with TheArtiCase for a tailored quote. Call, email or WhatsApp us directly."
+    },
+    "faq": {
+      "title": "Frequently Asked Questions",
+      "description": "Answers to the most common questions about our phone case printers, rental and events."
+    },
+    "overOns": {
+      "title": "About TheArtiCase",
+      "description": "Learn more about TheArtiCase: custom phone cases printed on site for events and businesses."
+    },
+    "zakelijk": {
+      "title": "Business Solutions",
+      "description": "Branded phone cases for companies, events and marketing campaigns."
+    },
+    "partner": {
+      "title": "Become a Partner",
+      "description": "Partner with TheArtiCase and offer our printers to your clients."
+    }
+  },
+  "nav": {
+    "home": "Home",
+    "verhuur": "Rental",
+    "machines": "Machines",
+    "evenementen": "Events",
+    "zakelijk": "Business",
+    "webshop": "Webshop",
+    "overOns": "About us",
+    "contact": "Contact",
+    "faq": "FAQ",
+    "blog": "Blog",
+    "menuOpen": "Open menu",
+    "menuClose": "Close menu"
+  },
+  "footer": {
+    "tagline": "Custom phone cases printed on site. The perfect activity for any event.",
+    "servicesHeading": "Services",
+    "eventsHeading": "Events",
+    "contactHeading": "Contact",
+    "privacy": "Privacy policy",
+    "terms": "Terms & conditions",
+    "rights": "All rights reserved",
+    "disclaimer": "Prices are indicative. Contact us for a tailored proposal. No rights can be derived from the content of this website.",
+    "faqLink": "Frequently Asked Questions",
+    "brochure": "Brochure",
+    "partner": "Become a Partner"
+  },
+  "common": {
+    "contactUs": "Contact us",
+    "requestQuote": "Request a Quote",
+    "requestQuoteShort": "Request quote",
+    "whatsapp": "WhatsApp",
+    "callNow": "Call now",
+    "learnMore": "Learn more",
+    "readMore": "Read more",
+    "viewAll": "View all",
+    "getStarted": "Get started",
+    "from": "From",
+    "perHalfDay": "per half day",
+    "guests": "guests",
+    "popular": "Popular",
+    "moreInfo": "More info",
+    "viewMachine": "View machine",
+    "bookNow": "Book now",
+    "home": "Home"
+  },
+  "languageSwitcher": {
+    "label": "Language",
+    "nl": "Nederlands",
+    "en": "English"
+  },
+  "heroVideo": {
+    "badge": "New in the Netherlands",
+    "rotatingWords": [
+      { "text": "Wedding", "emoji": "💍" },
+      { "text": "Festival", "emoji": "🎉" },
+      { "text": "Corporate Event", "emoji": "🏢" },
+      { "text": "Birthday", "emoji": "🎂" },
+      { "text": "Trade Show", "emoji": "📸" }
+    ],
+    "caseTypes": ["TPU", "Silicone", "Hardcase"],
+    "floatingCta": "Design your case",
+    "titleLine1": "Custom Cases for your",
+    "subtitleLine1": "Rent a printer for your event or order directly online.",
+    "subtitleHighlight": "Ready in 2.5 minutes",
+    "subtitleLine2": " — for 150+ phone models.",
+    "cta": {
+      "order": "Order Now",
+      "design": "Design Yours",
+      "rent": "Rental"
+    },
+    "pointer": "Print your own custom case — design it now!",
+    "trust": {
+      "ready": "Ready in 2.5 min",
+      "models": "150+ models",
+      "everywhere": "All of the Netherlands",
+      "online": "Order online too"
+    },
+    "heroAlt": "TheArtiCase phone case printer at an event"
+  },
+  "uspGrid": {
+    "usps": [
+      { "title": "Ready in 60 Seconds", "description": "Pick a photo, we print it. A minute later you have a case in your hand." },
+      { "title": "150+ Phone Models", "description": "iPhone, Samsung, Huawei, Xiaomi — we have a matching case for almost any phone." },
+      { "title": "Across the Netherlands", "description": "We come to your location, from Groningen to Maastricht. Setup, operation and teardown are on us." },
+      { "title": "Your Own Photo or Design", "description": "Upload your own photo, use a template, or let guests take a selfie on the spot." }
+    ]
+  },
+  "servicesOverview": {
+    "titlePre": "Our",
+    "titleHighlight": "Services",
+    "subtitle": "Rental for your event, or simply order a case for home.",
+    "services": [
+      {
+        "title": "Machine Rental",
+        "subtitle": "We come to you",
+        "description": "We bring the printer to your location. Operator, cases and ink are included — you don't have to arrange a thing.",
+        "cta": "View Options",
+        "stats": [
+          { "value": "150+", "label": "Models" },
+          { "value": "2.5 min", "label": "Per case" }
+        ]
+      },
+      {
+        "title": "Events",
+        "subtitle": "Weddings, festivals & more",
+        "description": "At weddings, corporate events and festivals guests line up. They take the case home with them.",
+        "cta": "View Events",
+        "stats": [
+          { "value": "20+", "label": "Events" },
+          { "value": "5★", "label": "Reviews" }
+        ]
+      },
+      {
+        "title": "Webshop",
+        "subtitle": "Order from home",
+        "description": "Upload your photo, pick your phone model and we'll ship the case within 3 business days.",
+        "cta": "To Webshop",
+        "stats": [
+          { "value": "€19.95", "label": "From" },
+          { "value": "3 days", "label": "Delivery" }
+        ]
+      }
+    ]
+  },
+  "howItWorks": {
+    "titlePre": "How Does",
+    "titleHighlight": "It Work?",
+    "subtitle": "In 4 simple steps to your very own custom phone case",
+    "steps": [
+      { "title": "Pick Your Phone", "description": "Select your brand and model. We support 150+ phones." },
+      { "title": "Create Your Design", "description": "Upload your own photo, take a selfie, or choose a template." },
+      { "title": "We Print", "description": "The machine prints your design with UV ink directly onto the case." },
+      { "title": "Take It Home", "description": "Within 2.5 minutes your case is ready. Dry, scratch-resistant, and yours." }
+    ]
+  },
+  "caseTypes": {
+    "titlePre": "Choose your",
+    "titleHighlight": "Case Type",
+    "subtitle": "We print on 3 types of cases. Each type is available for 150+ phone models.",
+    "imageAlt": "Three types of phone cases: TPU, silicone and hardcase",
+    "cta": "Design your case",
+    "types": [
+      {
+        "name": "TPU Case",
+        "description": "Flexible and shock-resistant. Lightweight protection with your own design.",
+        "features": ["Flexible material", "Shock-resistant", "All phone models"]
+      },
+      {
+        "name": "Silicone Case",
+        "description": "Soft touch with firm grip. Your design on a case that feels great in the hand.",
+        "features": ["Soft grip", "Scratch-resistant", "Shock-absorbing"]
+      },
+      {
+        "name": "Hardcase (PC)",
+        "description": "Sturdy polycarbonate with sharp print results. For the crispest colours and details.",
+        "features": ["Sturdy polycarbonate", "Sharpest print", "Slim fit"]
+      }
+    ]
+  },
+  "ctaSection": {
+    "defaultTitle": "Shall we have a chat?",
+    "defaultDescription": "Tell us about your event and we'll think along. A quote is always without obligation.",
+    "defaultCta": "Request a Quote",
+    "whatsappCta": "WhatsApp Us",
+    "heroAlt": "TheArtiCase phone case printer at an event"
+  },
+  "ctaBanner": {
+    "defaultCta": "Request a Quote"
+  },
+  "statsCounter": {
+    "stats": [
+      { "label": "Events" },
+      { "label": "Cases Printed" },
+      { "label": "Phone Models" },
+      { "label": "Machines Available" }
+    ]
+  },
+  "heroSimple": {
+    "imageFallback": "Image coming soon"
+  },
+  "heroSplit": {
+    "defaultCta": "Request a Quote",
+    "imageFallback": "Image coming soon"
+  },
+  "heroZakelijk": {
+    "badge": "B2B Solutions",
+    "titleLine1": "Boost your",
+    "titleLine2": "Brand & Events",
+    "subtitleBefore": "Branded phone cases as a marketing tool. Your logo, your design,",
+    "subtitleAfter": " printed live at events.",
+    "ctaQuote": "Business Quote",
+    "ctaOptions": "View Options",
+    "badges": [
+      { "text": "Corporate Events" },
+      { "text": "Team Building" },
+      { "text": "Brand Activations" }
+    ],
+    "stats": [
+      { "value": "20+", "label": "Events" },
+      { "value": "4000+", "label": "Cases printed" },
+      { "value": "2", "label": "Machines available" }
+    ],
+    "scroll": "Scroll"
+  },
+  "eventTypes": {
+    "titlePre": "Perfect for Every",
+    "titleHighlight": "Event",
+    "subtitle": "From intimate weddings to large festivals — we have the right solution.",
+    "more": "More Info"
+  },
+  "blogPreview": {
+    "titlePre": "Latest",
+    "titleHighlight": "Articles",
+    "read": "Read More",
+    "all": "All Articles",
+    "locale": "en-GB"
+  },
+  "techShowcase": {
+    "titlePre": "Professional",
+    "titleHighlight": "Technology",
+    "subtitle": "Our machines are built and tested with the utmost care",
+    "imageAlt": "The technology behind our phone case printers — assembly, showroom and electronics",
+    "highlights": [
+      { "label": "UV-LED Print Technology", "sublabel": "Industrial quality" },
+      { "label": "Tested on 150+ Models", "sublabel": "Perfect fit" },
+      { "label": "Dutch Service", "sublabel": "Always supported" },
+      { "label": "Print in <60 Seconds", "sublabel": "Lightning fast" }
+    ]
+  },
+  "comparisonTable": {
+    "titlePre": "TheArtiCase vs",
+    "titleHighlight": "Photobooth",
+    "subtitle": "Why a phone case printer beats a photobooth",
+    "headers": { "feature": "Feature", "artiCase": "TheArtiCase", "fotobooth": "Photobooth" },
+    "features": [
+      "Physical gift to take home",
+      "Ready instantly (2.5 min)",
+      "Usable every day after the event",
+      "Fully customisable",
+      "Company logo branding",
+      "Compact format available",
+      "Suitable for all ages",
+      "Social media sharing",
+      "Unique concept in the Netherlands",
+      "High perceived value"
+    ]
+  },
+  "pricingTable": {
+    "defaultTitle": "Transparent Pricing",
+    "popular": "Most Popular",
+    "custom": "Custom"
+  },
+  "faq": {
+    "defaultTitle": "Frequently Asked Questions"
+  },
+  "videoShowcase": {
+    "titlePre": "See it",
+    "titleHighlight": "in Action",
+    "subtitle": "This is what it looks like",
+    "videos": [
+      "Happy customers with their custom case",
+      "Customer showing their custom case",
+      "Custom print in action",
+      "Case ready on the spot",
+      "Happy customer",
+      "Our finest prints",
+      "Satisfied customer at an event",
+      "Unique bespoke cases",
+      "Custom design moment",
+      "Festive vibe at the machine",
+      "Unboxing a custom case",
+      "Cases in every colour",
+      "Print details up close"
+    ]
+  },
+  "videoReel": {
+    "defaultTitle": "See it",
+    "defaultHighlight": "in Action"
+  },
+  "gallery": {
+    "defaultTitle": "Our Creations"
+  },
+  "cookieConsent": {
+    "heading": "Cookies",
+    "bodyBefore": "We use cookies to improve your experience. Read our ",
+    "link": "privacy policy",
+    "bodyAfter": ".",
+    "decline": "Decline",
+    "accept": "Accept"
+  },
+  "whatsapp": {
+    "closeLabel": "Close",
+    "tooltipTitle": "Hi! Can we help you?",
+    "tooltipSub": "Usually reply within 5 min",
+    "ariaLabel": "Chat via WhatsApp"
+  },
+  "contactForm": {
+    "errors": {
+      "nameMin": "Please enter your name",
+      "emailInvalid": "Please enter a valid email address",
+      "subjectRequired": "Please select a subject",
+      "messageMin": "Please enter a message",
+      "sendFailed": "Something went wrong. Please try again or contact us via WhatsApp."
+    },
+    "success": {
+      "title": "Message Sent!",
+      "body": "We'll get back to you as soon as possible."
+    },
+    "labels": {
+      "name": "Name *",
+      "email": "Email *",
+      "phone": "Phone",
+      "subject": "Subject *",
+      "message": "Message *"
+    },
+    "placeholders": {
+      "name": "Your name",
+      "email": "you@email.com",
+      "phone": "+31 6 1234 5678",
+      "select": "Select...",
+      "message": "Your message..."
+    },
+    "subjects": {
+      "verhuur": "Rental information",
+      "offerte": "Request a quote",
+      "webshop": "Webshop question",
+      "samenwerking": "Partnership",
+      "anders": "Other"
+    },
+    "submit": "Send Message",
+    "submitting": "Sending..."
+  },
+  "offerteForm": {
+    "errors": {
+      "nameMin": "Please enter your name",
+      "emailInvalid": "Please enter a valid email address",
+      "phoneMin": "Please enter a valid phone number",
+      "eventTypeRequired": "Please select an event type",
+      "messageMin": "Tell us a bit more about your event",
+      "sendFailed": "Something went wrong. Please try again or contact us via WhatsApp."
+    },
+    "success": {
+      "title": "Thanks for your request!",
+      "body": "We'll get back to you within 24 hours."
+    },
+    "labels": {
+      "name": "Name *",
+      "email": "Email *",
+      "phone": "Phone *",
+      "company": "Company",
+      "eventType": "Event Type *",
+      "date": "Date",
+      "guests": "Number of Guests",
+      "machine": "Preferred Machine",
+      "message": "Message *"
+    },
+    "placeholders": {
+      "name": "Your full name",
+      "email": "you@email.com",
+      "phone": "+31 6 1234 5678",
+      "company": "Optional",
+      "select": "Select...",
+      "message": "Tell us about your event..."
+    },
+    "eventTypes": {
+      "bruiloft": "Wedding",
+      "bedrijfsfeest": "Corporate event",
+      "festival": "Festival",
+      "beurs": "Trade show / Expo",
+      "verjaardag": "Birthday",
+      "anders": "Other"
+    },
+    "machineOptions": {
+      "none": "No preference",
+      "modelV": "ArtiCase Pro",
+      "modelP": "ArtiCase Go",
+      "beide": "Both / Advice welcome"
+    },
+    "submit": "Request a Quote",
+    "submitting": "Sending...",
+    "disclaimer": "We respond within 24 hours. Your data is never shared with third parties."
+  }
+}
